@@ -1,16 +1,44 @@
-# warung_madura_gmedia
+# Warung Madura Gmedia
 
-A new Flutter project.
+A simple POS (Point of Sale) Flutter application for PT Warung Madura, designed to manage products, categories, and sales transactions efficiently.
+
+[Download Warung Madura Gmedia APK](https://drive.google.com/file/d/1U7CvuKHaJgUafNNNd6jA_wg92Z5IFF2k/view?usp=sharing)
+
+## Features
+
+1. **User Authentication**
+   - Login and logout functionality for users.
+
+2. **Category Management**
+   - Add new product categories.
+
+3. **Product Management**
+   - Add new products.
+   - Delete existing products.
+
+4. **Product Filtering**
+   - Filter products on the dashboard using state management.
+
+5. **Shopping Cart**
+   - Add products to the cart using state management.
+
+6. **Transactions**
+   - Process purchase transactions with state management support.
+
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK >= 3.0.0
+- Dart >= 3.0.0
+- Android Studio / VS Code
+- Device or Emulator
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/warung-madura-gmedia.git
+cd warung-madura-gmedia
