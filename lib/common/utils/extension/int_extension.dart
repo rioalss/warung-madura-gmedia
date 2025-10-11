@@ -9,7 +9,7 @@ extension IntExtension on int {
 
   /// Returns String formated rupiah
   String get toRupiah =>
-      NumberFormat.currency(locale: 'id', symbol: 'Rp. ', decimalDigits: 0)
+      NumberFormat.currency(locale: 'id', symbol: 'Rp ', decimalDigits: 0)
           .format(this);
   String get toPrettyNumber =>
       NumberFormat.currency(locale: 'id', symbol: '', decimalDigits: 0)
@@ -19,5 +19,4 @@ extension IntExtension on int {
 extension NullableIntExtension on int? {
   bool get isNull => this == null;
   bool get isNullOrZero => this == null || this == 0;
-
 }

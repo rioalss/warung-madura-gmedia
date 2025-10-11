@@ -1,0 +1,88 @@
+import 'dart:convert';
+
+class ApiResponse<T> {
+  ApiResponse({this.data, required this.code, required this.message, required this.error});
+
+  final T? data;
+  final int code;
+  final String message;
+  final bool error;
+
+  ApiResponse<T> copyWith({
+    T? data,
+    int? code,
+    String? message,
+    bool? success,
+  }) {
+    return ApiResponse<T>(
+      data: data ?? this.data,
+      code: code ?? this.code,
+      message: message ?? this.message,
+      error: success ?? this.error,
+    );
+  }
+
+  factory ApiResponse.fromRawJson(String str) => ApiResponse.fromJson(json.decode(str));
+
+  String toRawJson() => json.encode(toJson());
+
+  factory ApiResponse.fromJson(Map<String, dynamic> json) => ApiResponse(
+    data: json["data"],
+    code: json["code"],
+    message: json["message"],
+    error: json["error"],
+  );
+
+  Map<String, dynamic> toJson() => {
+    "data": data,
+    "code": code,
+    "message": message,
+    "error": error,
+  };
+}
+
+class PaginationResponse<T> {
+  PaginationResponse({this.data, required this.lastPage, required this.code, required this.message, required this.error});
+
+  final T? data;
+  final int lastPage;
+  final int code;
+  final String message;
+  final bool error;
+
+  PaginationResponse<T> copyWith({
+    T? data,
+    int? lastPage,
+    int? code,
+    String? message,
+    bool? success,
+  }) {
+    return PaginationResponse<T>(
+      data: data ?? this.data,
+      lastPage: lastPage ?? this.lastPage,
+      code: code ?? this.code,
+      message: message ?? this.message,
+      error: success ?? this.error,
+    );
+  }
+
+  factory PaginationResponse.fromRawJson(String str) => PaginationResponse.fromJson(json.decode(str));
+
+  String toRawJson() => json.encode(toJson());
+
+  factory PaginationResponse.fromJson(Map<String, dynamic> json) => PaginationResponse(
+    data: json["data"],
+    lastPage: json["last_page"],
+    code: json["code"],
+    message: json["message"],
+    error: json["error"],
+  );
+
+  Map<String, dynamic> toJson() => {
+    "data": data,
+    "last_page": lastPage,
+    "code": code,
+    "message": message,
+    "error": error,
+  };
+}

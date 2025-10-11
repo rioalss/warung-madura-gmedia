@@ -10,14 +10,9 @@ import 'package:warung_madura_gmedia/screen/auth/presentation/widgets/image_back
 import 'package:warung_madura_gmedia/theme/color.dart';
 import 'package:warung_madura_gmedia/theme/typography.dart';
 
-class OnboardingScreen extends StatefulWidget {
+class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});
 
-  @override
-  State<OnboardingScreen> createState() => _OnboardingScreenState();
-}
-
-class _OnboardingScreenState extends State<OnboardingScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -36,8 +31,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     );
   }
 
-  // ---------------------------
-  // Content Section
   // ---------------------------
   Widget _buildContent() {
     return Column(
@@ -70,8 +63,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   }
 
   // ---------------------------
-  // Image Background Layer
-  // ---------------------------
   Widget _buildImageBackground() {
     return Expanded(
       child: Stack(
@@ -101,8 +92,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     );
   }
 
-  // ---------------------------
-  // Start Button
   // ---------------------------
   Widget _buildStartButton() {
     return Positioned(

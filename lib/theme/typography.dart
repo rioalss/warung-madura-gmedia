@@ -143,6 +143,7 @@ class FontColors {
   late FontColor grayscale500 = FontColor(color: BaseColor.grayscale500, style: style);
   late FontColor grayscale200 = FontColor(color: BaseColor.grayscale200, style: style);
   late FontColor grayscale50 = FontColor(color: BaseColor.grayscale50, style: style);
+  late FontColor blue800 = FontColor(color: BaseColor.blue800, style: style);
   late FontColor blue600 = FontColor(color: BaseColor.blue600, style: style);
   late FontColor blue500 = FontColor(color: BaseColor.blue500, style: style);
   late FontColor blue400 = FontColor(color: BaseColor.blue400, style: style);

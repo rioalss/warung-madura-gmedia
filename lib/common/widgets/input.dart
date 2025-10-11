@@ -37,6 +37,7 @@ class Input extends StatefulWidget {
   final Color? cursorColor;
   final Color? borderColor;
   final Color? borderColorError;
+  final Color? filledColor;
   final double? suffixMaxheight;
   final Clip? clipBehavior;
   final TextAlign? textAlign;
@@ -94,7 +95,8 @@ class Input extends StatefulWidget {
       this.onFieldSubmitted,
       this.labelStyle,
       this.obscuringCharacter,
-      this.inputFormatters});
+      this.inputFormatters,
+      this.filledColor});
 
   @override
   State<Input> createState() => _InputState();
@@ -154,9 +156,7 @@ class _InputState extends State<Input> {
             inputFormatters: widget.inputFormatters,
             textCapitalization:
                 widget.textCapitalization ?? TextCapitalization.none,
-            // readOnly: _isDisabled(),
             validator: widget.validator,
-            // cursorColor: cursorColor ?? _getInputColorByStyle(style),
             cursorColor: widget.cursorColor ?? BaseColor.blue400,
             obscureText: widget.obscureText ?? false,
             obscuringCharacter: widget.obscuringCharacter ?? '•',
@@ -176,16 +176,9 @@ class _InputState extends State<Input> {
                       BoxConstraints(maxHeight: widget.suffixMaxheight ?? 55.h),
                   prefixIconConstraints:
                       BoxConstraints(maxHeight: widget.suffixMaxheight ?? 55.h),
-
-                  // floatingLabelStyle: TextStyle(
-                  //     color:
-                  //         labelColorFloating ?? _getInputBorderColorByStyle(style),
-                  //     fontSize: labelFontSize ?? 14,
-                  //     fontWeight: labelFontWeight ?? FontWeight.w600),
                   filled: widget.filled,
+                  fillColor: widget.filledColor,
                   hintText: widget.hint,
-                  // floatingLabelBehavior:
-                  //     floatingLabelBehavior ?? FloatingLabelBehavior.auto,
                   hintStyle: TextStyle(
                     fontWeight: widget.hintFontWeight ?? FontWeight.w500,
                     fontSize: widget.hintFontSize ?? 16,
@@ -196,8 +189,6 @@ class _InputState extends State<Input> {
                         horizontal: 14.w,
                         vertical: 14.h,
                       ),
-                  // fillColor: _isFocused.value ? AppColor.gray5 : Colors.transparent,
-                  // focusColor: AppColor.gray5,
                   prefixIcon: widget.prefixWidget,
                   suffixIcon: Padding(
                       padding: EdgeInsets.symmetric(horizontal: 14.w),
@@ -222,9 +213,9 @@ class _InputState extends State<Input> {
                                   widget.borderColor ?? BaseColor.grayscale700))
                       : null,
                   errorStyle: TextStyle(
-                    fontWeight: widget.hintFontWeight ?? FontWeight.w400,
-                    fontSize: widget.hintFontSize ?? 14,
-                    color: widget.borderColorError,
+                    fontWeight: widget.hintFontWeight ?? FontWeight.w600,
+                    fontSize: widget.hintFontSize ?? 10,
+                    color: widget.borderColorError ?? BaseColor.red600,
                   ),
                   errorBorder: widget.border
                       ? OutlineInputBorder(

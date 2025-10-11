@@ -20,7 +20,7 @@ class _ArrowAnimatedState extends State<ArrowAnimated>
     super.initState();
     _controller = AnimationController(
       vsync: this,
-      duration: const Duration(seconds: 1),
+      duration: const Duration(milliseconds: 2000),
     )..repeat();
   }
 

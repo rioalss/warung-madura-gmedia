@@ -42,6 +42,33 @@ class $AssetsFontsGen {
   /// File path: assets/fonts/Inter-Thin.ttf
   String get interThin => 'assets/fonts/Inter-Thin.ttf';
 
+  /// File path: assets/fonts/Montserrat-Black.ttf
+  String get montserratBlack => 'assets/fonts/Montserrat-Black.ttf';
+
+  /// File path: assets/fonts/Montserrat-Bold.ttf
+  String get montserratBold => 'assets/fonts/Montserrat-Bold.ttf';
+
+  /// File path: assets/fonts/Montserrat-ExtraBold.ttf
+  String get montserratExtraBold => 'assets/fonts/Montserrat-ExtraBold.ttf';
+
+  /// File path: assets/fonts/Montserrat-ExtraLight.ttf
+  String get montserratExtraLight => 'assets/fonts/Montserrat-ExtraLight.ttf';
+
+  /// File path: assets/fonts/Montserrat-Light.ttf
+  String get montserratLight => 'assets/fonts/Montserrat-Light.ttf';
+
+  /// File path: assets/fonts/Montserrat-Medium.ttf
+  String get montserratMedium => 'assets/fonts/Montserrat-Medium.ttf';
+
+  /// File path: assets/fonts/Montserrat-Regular.ttf
+  String get montserratRegular => 'assets/fonts/Montserrat-Regular.ttf';
+
+  /// File path: assets/fonts/Montserrat-SemiBold.ttf
+  String get montserratSemiBold => 'assets/fonts/Montserrat-SemiBold.ttf';
+
+  /// File path: assets/fonts/Montserrat-Thin.ttf
+  String get montserratThin => 'assets/fonts/Montserrat-Thin.ttf';
+
   /// File path: assets/fonts/PlusJakartaSans-Bold.ttf
   String get plusJakartaSansBold => 'assets/fonts/PlusJakartaSans-Bold.ttf';
 
@@ -78,6 +105,15 @@ class $AssetsFontsGen {
         interRegular,
         interSemiBold,
         interThin,
+        montserratBlack,
+        montserratBold,
+        montserratExtraBold,
+        montserratExtraLight,
+        montserratLight,
+        montserratMedium,
+        montserratRegular,
+        montserratSemiBold,
+        montserratThin,
         plusJakartaSansBold,
         plusJakartaSansExtraBold,
         plusJakartaSansExtraLight,
@@ -95,12 +131,18 @@ class $AssetsIconsGen {
   SvgGenImage get addFillIcon =>
       const SvgGenImage('assets/icons/add-fill-icon.svg');
 
+  /// File path: assets/icons/blur-left.svg
+  SvgGenImage get blurLeft => const SvgGenImage('assets/icons/blur-left.svg');
+
+  /// File path: assets/icons/blur-right.svg
+  SvgGenImage get blurRight => const SvgGenImage('assets/icons/blur-right.svg');
+
   /// File path: assets/icons/cart-outline-icons.svg
   SvgGenImage get cartOutlineIcons =>
       const SvgGenImage('assets/icons/cart-outline-icons.svg');
 
-  /// File path: assets/icons/cash-icon.svg
-  SvgGenImage get cashIcon => const SvgGenImage('assets/icons/cash-icon.svg');
+  /// File path: assets/icons/check_box.svg
+  SvgGenImage get checkBox => const SvgGenImage('assets/icons/check_box.svg');
 
   /// File path: assets/icons/confirm-success-icon.svg
   SvgGenImage get confirmSuccessIcon =>
@@ -118,6 +160,12 @@ class $AssetsIconsGen {
   SvgGenImage get eyeFillIcon =>
       const SvgGenImage('assets/icons/eye-fill-icon.svg');
 
+  /// File path: assets/icons/home-icon.svg
+  SvgGenImage get homeIcon => const SvgGenImage('assets/icons/home-icon.svg');
+
+  /// File path: assets/icons/logout.svg
+  SvgGenImage get logout => const SvgGenImage('assets/icons/logout.svg');
+
   /// File path: assets/icons/minus-icon.svg
   SvgGenImage get minusIcon => const SvgGenImage('assets/icons/minus-icon.svg');
 
@@ -125,11 +173,20 @@ class $AssetsIconsGen {
   SvgGenImage get navigateNextIcon =>
       const SvgGenImage('assets/icons/navigate_next-icon.svg');
 
+  /// File path: assets/icons/person-icon.svg
+  SvgGenImage get personIcon =>
+      const SvgGenImage('assets/icons/person-icon.svg');
+
+  /// File path: assets/icons/plus-big-icons.svg
+  SvgGenImage get plusBigIcons =>
+      const SvgGenImage('assets/icons/plus-big-icons.svg');
+
   /// File path: assets/icons/plus-icon.svg
   SvgGenImage get plusIcon => const SvgGenImage('assets/icons/plus-icon.svg');
 
-  /// File path: assets/icons/qris-icon.svg
-  SvgGenImage get qrisIcon => const SvgGenImage('assets/icons/qris-icon.svg');
+  /// File path: assets/icons/plus-medium-icon.svg
+  SvgGenImage get plusMediumIcon =>
+      const SvgGenImage('assets/icons/plus-medium-icon.svg');
 
   /// File path: assets/icons/radio-selected-icon.svg
   SvgGenImage get radioSelectedIcon =>
@@ -138,6 +195,9 @@ class $AssetsIconsGen {
   /// File path: assets/icons/radio-unselected-icon.svg
   SvgGenImage get radioUnselectedIcon =>
       const SvgGenImage('assets/icons/radio-unselected-icon.svg');
+
+  /// File path: assets/icons/run_box.svg
+  SvgGenImage get runBox => const SvgGenImage('assets/icons/run_box.svg');
 
   /// File path: assets/icons/search-icon.svg
   SvgGenImage get searchIcon =>
@@ -161,18 +221,25 @@ class $AssetsIconsGen {
   /// List of all assets
   List<SvgGenImage> get values => [
         addFillIcon,
+        blurLeft,
+        blurRight,
         cartOutlineIcons,
-        cashIcon,
+        checkBox,
         confirmSuccessIcon,
         dragLineBsIcon,
         eyeClosedIcons,
         eyeFillIcon,
+        homeIcon,
+        logout,
         minusIcon,
         navigateNextIcon,
+        personIcon,
+        plusBigIcons,
         plusIcon,
-        qrisIcon,
+        plusMediumIcon,
         radioSelectedIcon,
         radioUnselectedIcon,
+        runBox,
         searchIcon,
         successTransIcon,
         trashIcon,
@@ -184,6 +251,18 @@ class $AssetsIconsGen {
 class $AssetsImagesGen {
   const $AssetsImagesGen();
 
+  /// File path: assets/images/banner1.png
+  AssetGenImage get banner1 => const AssetGenImage('assets/images/banner1.png');
+
+  /// File path: assets/images/banner2.png
+  AssetGenImage get banner2 => const AssetGenImage('assets/images/banner2.png');
+
+  /// File path: assets/images/banner3.png
+  AssetGenImage get banner3 => const AssetGenImage('assets/images/banner3.png');
+
+  /// File path: assets/images/barcode.png
+  AssetGenImage get barcode => const AssetGenImage('assets/images/barcode.png');
+
   /// File path: assets/images/bg1.png
   AssetGenImage get bg1 => const AssetGenImage('assets/images/bg1.png');
 
@@ -193,8 +272,66 @@ class $AssetsImagesGen {
   /// File path: assets/images/bg3.png
   AssetGenImage get bg3 => const AssetGenImage('assets/images/bg3.png');
 
+  /// File path: assets/images/blur-left.png
+  AssetGenImage get blurLeft =>
+      const AssetGenImage('assets/images/blur-left.png');
+
+  /// File path: assets/images/blur-right.png
+  AssetGenImage get blurRight =>
+      const AssetGenImage('assets/images/blur-right.png');
+
+  /// File path: assets/images/cash.png
+  AssetGenImage get cash => const AssetGenImage('assets/images/cash.png');
+
+  /// File path: assets/images/nav-bg.png
+  AssetGenImage get navBg => const AssetGenImage('assets/images/nav-bg.png');
+
+  /// File path: assets/images/pp.png
+  AssetGenImage get pp => const AssetGenImage('assets/images/pp.png');
+
+  /// File path: assets/images/product.png
+  AssetGenImage get product => const AssetGenImage('assets/images/product.png');
+
+  /// File path: assets/images/qris.png
+  AssetGenImage get qris => const AssetGenImage('assets/images/qris.png');
+
   /// List of all assets
-  List<AssetGenImage> get values => [bg1, bg2, bg3];
+  List<AssetGenImage> get values => [
+        banner1,
+        banner2,
+        banner3,
+        barcode,
+        bg1,
+        bg2,
+        bg3,
+        blurLeft,
+        blurRight,
+        cash,
+        navBg,
+        pp,
+        product,
+        qris
+      ];
+}
+
+class $AssetsLogoGen {
+  const $AssetsLogoGen();
+
+  /// File path: assets/logo/logo-png.png
+  AssetGenImage get logoPng => const AssetGenImage('assets/logo/logo-png.png');
+
+  /// File path: assets/logo/logo-rectangle.png
+  AssetGenImage get logoRectangle =>
+      const AssetGenImage('assets/logo/logo-rectangle.png');
+
+  /// File path: assets/logo/logo.png
+  AssetGenImage get logo => const AssetGenImage('assets/logo/logo.png');
+
+  /// File path: assets/logo/logo_svg.svg
+  SvgGenImage get logoSvg => const SvgGenImage('assets/logo/logo_svg.svg');
+
+  /// List of all assets
+  List<dynamic> get values => [logoPng, logoRectangle, logo, logoSvg];
 }
 
 class Assets {
@@ -203,6 +340,7 @@ class Assets {
   static const $AssetsFontsGen fonts = $AssetsFontsGen();
   static const $AssetsIconsGen icons = $AssetsIconsGen();
   static const $AssetsImagesGen images = $AssetsImagesGen();
+  static const $AssetsLogoGen logo = $AssetsLogoGen();
 }
 
 class AssetGenImage {

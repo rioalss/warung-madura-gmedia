@@ -8,6 +8,8 @@ extension DateTimeExtension on DateTime {
   /// Formats to a localized string (e.g. "Friday, 19 September 2025").
   String get toDate => DateFormat('EEEE, dd MMMM yyyy', Get.locale?.toString())
       .format(this.toLocal());
+  String get toSimpleDate => DateFormat('dd MMMM yyyy', Get.locale?.toString())
+      .format(this.toLocal());
 
   /// Returns this date with the current system time.
   DateTime withTimeOfNow() {

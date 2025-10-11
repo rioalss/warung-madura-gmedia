@@ -1,3 +1,5 @@
+// ignore_for_file: use_full_hex_values_for_flutter_colors
+
 import 'package:flutter/material.dart';
 
 class BaseColor {
@@ -66,4 +68,8 @@ class BaseColor {
   static const Color blue200 = Color(0xffAABCF4);
   static const Color blue100 = Color(0xffD6DFFA);
   static const Color blue50 = Color(0xffE8EDFC);
+ 
+  static const Color shadow = Color(0xffd1d1d11a);
+  static const Color gray = Color(0xff374957);
+  static const Color borderDotted = Color(0xff969696);
 }

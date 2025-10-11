@@ -13,6 +13,9 @@ class FontFamily {
   /// Font family: Inter
   static const String inter = 'Inter';
 
+  /// Font family: Montserrat
+  static const String montserrat = 'Montserrat';
+
   /// Font family: PlusJakartaSans
   static const String plusJakartaSans = 'PlusJakartaSans';
 }

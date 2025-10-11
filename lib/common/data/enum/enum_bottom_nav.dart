@@ -1,0 +1,4 @@
+enum EnumBottomNavPage {
+  home,
+  profile,
+}
