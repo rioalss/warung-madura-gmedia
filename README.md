@@ -2,7 +2,7 @@
 
 A simple POS (Point of Sale) Flutter application for PT Warung Madura, designed to manage products, categories, and sales transactions efficiently.
 
-[Download Warung Madura Gmedia APK](https://drive.google.com/file/d/1U7CvuKHaJgUafNNNd6jA_wg92Z5IFF2k/view?usp=sharing)
+[Download Warung Madura Gmedia APK](https://drive.google.com/file/d/1QilEtShKL_joxHcG71JkcfZflGxy1vT1/view?usp=sharing)
 
 ## Features
 
