@@ -13,14 +13,9 @@ import 'package:warung_madura_gmedia/screen/profile/presentation/widgets/bs_conf
 import 'package:warung_madura_gmedia/theme/color.dart';
 import 'package:warung_madura_gmedia/theme/typography.dart';
 
-class ProfileScreen extends StatefulWidget {
+class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
 
-  @override
-  State<ProfileScreen> createState() => _ProfileScreenState();
-}
-
-class _ProfileScreenState extends State<ProfileScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

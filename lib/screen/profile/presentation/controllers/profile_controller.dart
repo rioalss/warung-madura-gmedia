@@ -24,14 +24,6 @@ class ProfileController extends GetxController {
 
   UserModel? userModel;
 
-  @override
-  void onInit() {
-    ever(status, _handleStatusChange);
-    super.onInit();
-  }
-
-  Future<void> _handleStatusChange(ProfileStatus status) async {}
-
   Future<void> getMe() async {
     status.value = ProfileStatus.loading;
 
@@ -44,7 +36,6 @@ class ProfileController extends GetxController {
     }
 
     userModel = response.data;
-    // CustomToast.showToast(message: response.message);
     status.value = ProfileStatus.success;
     update();
   }

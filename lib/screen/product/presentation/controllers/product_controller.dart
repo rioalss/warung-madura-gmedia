@@ -155,7 +155,6 @@ class ProductController extends GetxController {
     }
 
     listProduct = response.data ?? [];
-    // CustomToast.showToast(message: response.message);
     status.value = ProductStatus.getSuccess;
     update();
   }
@@ -176,15 +175,26 @@ class ProductController extends GetxController {
     update();
   }
 
+  /// Computes a score to determine how "interesting" a product is.
+  /// Higher scores indicate higher relevance or attractiveness.
   double _computeInterestScore(ProductModel p) {
     double score = 0;
 
+    // Add 0.3 if the product has an image
     if (p.pictureUrl?.isNotEmpty ?? false) score += 0.3;
+
+    // Add 0.25 if the product was created within the last 7 days
     if (p.createdAt != null &&
         DateTime.now().difference(p.createdAt!).inDays <= 7) score += 0.25;
+
+    // Add 0.15 if the product was updated within the last 3 days
     if (p.updatedAt != null &&
         DateTime.now().difference(p.updatedAt!).inDays <= 3) score += 0.15;
+
+    // Add 0.2 if the product price is between 10,000 and 50,000
     if (p.price != null && p.price! >= 10000 && p.price! <= 50000) score += 0.2;
+
+    // Add 0.1 if the product is not deleted
     if (p.deletedAt == null) score += 0.1;
 
     return score;
